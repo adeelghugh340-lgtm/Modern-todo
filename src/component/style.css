@@ -1,6 +1,103 @@
-.container{
+/* todo list start her */
+body{
 
+  background-color: #0c3b2E;
+}
+.date{
 
-    width: 400px;
-    background-color: red;
+  border: 1px solid silver;
+  border-radius: 10px;
+  width: 40%;
+  height: 5.5em;
+  color: white;
+  font-weight: 600;
+  font-size: 1.9em;
+  display: flex;
+text-align: center;
+flex-direction: column;
+justify-content: center;
+}
+.status{
+   border: 1px solid silver;
+  border-radius: 10px;
+  width: 40%;
+   /* height: 5.5em; */
+   display: flex;
+   justify-content: center;
+}
+.heade{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1em;
+  gap: 1em;
+}
+.todo-container{
+  width: 83%;
+  margin: auto;
+  margin-top: 1em;
+
+}
+.search-bar{
+  display: flex;
+  align-items: center;
+  margin: auto;
+  gap: 0.6em;
+
+}
+.todos{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3em;
+  margin-top: 1em;
+  font: 1em;
+  border: 1px solid silver;
+  border-radius: 10px;
+ 
+  padding: 0.5em;
+  /* background-color: red; */
+  color: white;
+
+}
+ .uu{
+  width: 80%;
+  /* height: 100px; */
+  padding: 0.4em;
+  font-size: 1.3em;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+
+}
+ .ghugh{
+  width: 20%;
+  padding: 0.4em;
+  font-size: 1.3em;
+  border: none;
+  border-radius: 5px;
+    background-color: #00cc40;
+    color: white;
+}
+.todo .check-btn{
+
+  width: 2em;
+  height: 2em;
+  border: none;
+}
+.todo .text{
+
+  font-size: 1em;
+  color: white;
+} 
+/* .kk{
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-content: space-around;
+} */
+button{
+
+  background-color: #00cc40;
+  border-radius: 8px;
 }
