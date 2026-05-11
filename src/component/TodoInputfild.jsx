@@ -5,24 +5,36 @@ const TodoInputfild = () => {
   const [input,setInput] = useState("");
   const [todos,setTodos] = useState ([])
   const[editId,setEditId] = useState(null);
-    const getDate=()=>{
-      const dt = new Date();
-      const date = dt.getDate();
-      const time= dt.toLocaleTimeString("en-IN",{
-        time:"long"
-      })
-      const month = dt.toLocaleDateString("en-IN",{
-        month:"long"
-      })
-      const weekday = dt.toLocaleDateString("en-IN",{
-        weekday:"long"
-      })
-     
-      const todayDate = {date:date,month:month,weekday:weekday,time:time }
-      setDate(todayDate)
-      
-    
-    }
+  
+    const getDate = () => {
+  const dt = new Date();
+
+  const date = dt.getDate();
+
+  const month = dt.toLocaleDateString("en-IN", {
+    month: "long",
+  });
+
+  const weekday = dt.toLocaleDateString("en-IN", {
+    weekday: "long",
+  });
+
+  // Hours and Minutes
+  const time = dt.toLocaleTimeString("en-IN", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit", // optional
+  });
+
+  const todayDate = {
+    date: date,
+    month: month,
+    weekday: weekday,
+    time: time,
+  };
+
+  setDate(todayDate);
+};
 useEffect(()=>{
 getDate();
 
@@ -81,6 +93,7 @@ let completedTask = todos.filter((curTodo)=>curTodo.completed).length;
         <div className="date">
     {date.date}, {date.month}
     <div>{date.weekday}</div>
+    <div>{date.time}</div>
         </div>
         <div className="status">
          <Chart total={total} completedTask={completedTask}/>
